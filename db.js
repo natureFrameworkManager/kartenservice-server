@@ -96,7 +96,8 @@ db.exec(`
     (71, null, 'Cafeteria Koburger Straße', NULL),
     (72, 127, 'Cafeteria Philipp-Rosenthal-Straße/Mensaria am Botanischen Garten', 'Mensaria am Bota. Garten'),
     (73, null, 'Cafeteria Wächterstraße', NULL),
-    (null, null, 'Cafeteria im Musikviertel/Albertina', 'Cafeteria im Musikviertel');
+    (null, null, 'Cafeteria im Musikviertel/Albertina', 'Cafeteria im Musikviertel'),
+    (null, null, 'Mensa Petersteinweg Kasse am historischen Saal', 'PSW Automaten Theke');
 `);
 db.exec(`
     CREATE TABLE IF NOT EXISTS meals (
