@@ -622,6 +622,11 @@ export function computeCardStats(cardnumber, dateStart, dateEnd, locationIds) {
         const dateStr = millisecondsToDateStr(ts);
         const positions = posByTransId[transFullId] || [];
 
+        if (!location || !location.id) {
+            console.warn(`Unknown location for internal name: ${trans.ortName}`);
+            continue;
+        }
+
         // Track unique visit days (per canteen) and the first transaction timestamp for time-slot computation
         aggregateToSubStats(visitAggregator, 1, ts, location.id, registerName, '');
         allVisitDates.add(dateStr);
